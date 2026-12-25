@@ -1,325 +1,418 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#050816">
-  <meta name="description" content="Lakshy Mudgal — AI and data science enthusiast building thoughtful digital experiences, machine learning projects, and creative technology.">
-  <meta property="og:title" content="Lakshy Mudgal | Developer Portfolio">
-  <meta property="og:description" content="Exploring AI, data science, and the future of digital experiences.">
-  <title>Lakshy Mudgal — Developer / AI Explorer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="script.js"></script>
-</head>
-<body>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="cyber-grid" aria-hidden="true"></div>
-  <canvas id="particles" aria-hidden="true"></canvas>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0c10" />
 
-  <header class="site-header" id="top">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Lakshy Mudgal home"><span class="brand-mark">L<span>M</span></span><span class="brand-name">LAKSHY<span>.</span></span></a>
-      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#journey" class="nav-link">Journey</a>
-        <a href="#contact" class="nav-link nav-contact">Contact <span>↗</span></a>
-      </div>
+  <title>Lakshy Mudgal | AI & Machine Learning Developer</title>
+  <meta name="description" content="Portfolio of Lakshy Mudgal — exploring AI, machine learning, automation and intelligent software." />
+  <meta name="author" content="Lakshy Mudgal" />
+  <meta property="og:title" content="Lakshy Mudgal | Developer Portfolio" />
+  <meta property="og:description" content="Building intelligent systems and meaningful digital experiences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.png" />
+
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="noise"></div>
+
+  <header class="header">
+    <a class="logo" href="#home">LM<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#work">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav-contact">Let's Talk <span>↗</span></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section-pad" id="home">
-      <div class="shell hero-layout">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> DIGITAL THINKER <span class="eyebrow-line"></span> OPEN TO WHAT'S NEXT</div>
-          <p class="hero-kicker">HELLO, I'M</p>
-          <h1>LAKSHY<br><span class="gradient-text">MUDGAL</span><span class="hero-period">.</span></h1>
-          <div class="hero-role">I BUILD <span class="typing-text" aria-live="polite">digital experiences</span><span class="typing-caret">|</span></div>
-          <p class="hero-headline">Building The Future,<br><span>One Line At A Time.</span></p>
-          <p class="hero-description">Developer <i>·</i> Tech Enthusiast <i>·</i> Creative Thinker</p>
-          <p class="hero-intro">I explore technology, build digital experiences, solve problems, and continuously push my boundaries through code and creativity.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">Explore My Work <span>↗</span></a>
-            <a class="button button-ghost" href="#contact">Contact Me <span>↗</span></a>
-          </div>
-          <div class="hero-meta"><span><b>01</b> / CURIOUS BY DEFAULT</span><span class="meta-rule"></span><span>SCROLL TO EXPLORE <span class="scroll-arrow">↓</span></span></div>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+
+        <p class="hero-intro">HELLO, I'M LAKSHY MUDGAL</p>
+
+        <h1>
+          Building the<br />
+          <span class="serif italic">intelligent</span><br />
+          future<span class="accent">.</span>
+        </h1>
+
+        <p class="hero-description">
+          I explore the intersection of artificial intelligence,
+          machine learning and creative engineering to build
+          technology that makes a difference.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">Explore my work <span>↗</span></a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
         </div>
 
-        <div class="hero-art reveal" aria-label="Abstract orbital digital illustration">
-          <div class="art-topline"><span>FIG. 001 — CREATIVE SYSTEM</span><span>LM / 2026</span></div>
-          <div class="orbit-scene">
-            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
-            <div class="orbit-core"><div class="core-inner"><span>LM</span><small>BUILD / LEARN</small></div></div>
-            <span class="orbit-node node-a"></span><span class="orbit-node node-b"></span><span class="orbit-node node-c"></span>
-            <span class="float-label label-ai">✳ AI / ML</span>
-            <span class="float-label label-code">&lt;/&gt; CODE</span>
-            <span class="float-label label-data">◈ DATA</span>
-            <span class="float-label label-ideas">✦ IDEAS</span>
-          </div>
-          <div class="art-bottomline"><span>IDEAS INTO INTERFACES</span><span class="art-coordinate">28° 41' N&nbsp; / &nbsp;77° 13' E</span></div>
-          <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+        <div class="hero-meta">
+          <span>AI & MACHINE LEARNING</span>
+          <span>DEVELOPER PORTFOLIO · 2026</span>
         </div>
       </div>
-      <div class="hero-bottom shell"><span>SCROLL TO DISCOVER</span><span class="hero-bottom-line"></span><span>EST. IN CURIOSITY</span></div>
-    </section>
 
-    <section class="about section-pad" id="about">
-      <div class="shell">
-        <div class="section-heading reveal"><p class="section-index">01 / THE PERSON</p><h2>Beyond The <span class="gradient-text">Code</span></h2><p class="section-lead">Curiosity is the starting point. Building is how I explore.</p></div>
-        <div class="about-grid">
-          <div class="about-copy glass-panel reveal"><span class="panel-index">A LITTLE ABOUT ME <b>↘</b></span><p>I'm a technology enthusiast who enjoys exploring new ideas, learning modern technologies, and transforming concepts into meaningful digital experiences. I believe in continuous improvement, creative problem-solving, and learning by building.</p><p class="about-note">Currently exploring the intersection of intelligent systems, data, and useful digital products.</p></div>
-          <div class="principles">
-            <article class="principle-card glass-panel reveal"><div class="principle-icon">◎</div><div><span class="mini-label">01 / MINDSET</span><h3>Always Learning</h3><p>Stay curious. Keep evolving.</p></div><span class="card-arrow">↗</span></article>
-            <article class="principle-card glass-panel reveal"><div class="principle-icon">✳</div><div><span class="mini-label">02 / PASSION</span><h3>Technology & Development</h3><p>Exploring ideas through technology.</p></div><span class="card-arrow">↗</span></article>
-            <article class="principle-card glass-panel reveal"><div class="principle-icon">⌁</div><div><span class="mini-label">03 / MISSION</span><h3>Useful Digital Experiences</h3><p>Build with intention and purpose.</p></div><span class="card-arrow">↗</span></article>
-          </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="visual-core">
+          <span class="core-symbol">λ</span>
+          <span class="core-label">THINK · BUILD · EVOLVE</span>
         </div>
+
+        <div class="floating-card card-top">
+          <span class="mini-label">CURRENT FOCUS</span>
+          <strong>Artificial Intelligence</strong>
+          <span class="card-arrow">↗</span>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="mini-label">MINDSET</span>
+          <strong>Curiosity → Creation</strong>
+        </div>
+
+        <span class="visual-index">01 / 05</span>
       </div>
+
+      <a class="scroll-indicator" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <section class="skills section-pad" id="skills">
-      <div class="shell">
-        <div class="section-heading reveal"><p class="section-index">02 / CAPABILITIES</p><h2>My Technical <span class="gradient-text">Arsenal</span></h2><p class="section-lead">A growing toolkit for turning problems into possibilities.</p></div>
-        <div class="skills-grid">
-          <article class="skill-card glass-panel reveal"><div class="skill-card-head"><span class="skill-symbol">&lt;/&gt;</span><span class="mini-label">01 — INTERFACES</span></div><h3>Frontend Development</h3><p>Building accessible, responsive experiences for the web.</p><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
-          <article class="skill-card glass-panel reveal"><div class="skill-card-head"><span class="skill-symbol">⌘</span><span class="mini-label">02 — WORKFLOW</span></div><h3>Tools & Platforms</h3><p>Tools that support a focused and collaborative workflow.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div></article>
-          <article class="skill-card glass-panel reveal"><div class="skill-card-head"><span class="skill-symbol">✳</span><span class="mini-label">03 — APPROACH</span></div><h3>Other Skills</h3><p>Habits and ways of thinking that shape how I work.</p><div class="skill-tags"><span>Problem Solving</span><span>Responsive Design</span><span>Continuous Learning</span></div></article>
-        </div>
-        <div class="skills-footnote"><span class="status-dot"></span> SKILLS ARE A WORK IN PROGRESS — ALWAYS LEARNING, ALWAYS BUILDING.</div>
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <span class="section-number">01 / ABOUT</span>
+        <span class="section-line"></span>
       </div>
-    </section>
 
-    <section class="projects section-pad" id="projects">
-      <div class="shell">
-        <div class="section-heading reveal"><p class="section-index">03 / SELECTED EXPLORATIONS</p><h2>Projects From My <span class="gradient-text">Digital Lab</span></h2><p class="section-lead">A selection of repositories from my GitHub. Open each case study to complete the editable project story.</p></div>
-        <article class="featured-project glass-panel reveal">
-          <div class="featured-visual">
-            <div class="visual-window">
-              <div class="window-bar"><span></span><span></span><span></span><b>AI_REEL_AUTOMATION / PIPELINE</b></div>
-              <div class="pipeline">
-                <div class="pipeline-step"><i>✳</i><b>AI SCRIPT</b><small>01 / GENERATE</small></div><span class="pipeline-arrow">→</span>
-                <div class="pipeline-step"><i>▧</i><b>VISUALS</b><small>02 / CREATE</small></div><span class="pipeline-arrow">→</span>
-                <div class="pipeline-step"><i>▶</i><b>REEL</b><small>03 / RENDER</small></div>
-              </div>
-              <div class="visual-wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-              <div class="visual-terminal"><span>root@lab:~$</span> awaiting verified project details<span class="terminal-cursor">_</span></div>
-            </div>
-            <div class="featured-stamp">FEATURED<br><b>PROJECT 01</b></div>
-          </div>
-          <div class="featured-copy"><div class="project-meta"><span class="project-number">01 / FEATURED</span><span class="project-category">AI · AUTOMATION · VIDEO</span></div><h3>AI Reel<br><span class="gradient-text">Automation</span></h3><p class="project-summary">An n8n-powered workflow that streamlines short-form video production by connecting AI-generated visual assets with automated video composition and rendering. Built with n8n, OpenAI Gateway, Shotstack, and REST API integrations.</p><div class="project-tags"><span>n8n</span><span>OpenAI Gateway</span><span>Shotstack</span><span>REST APIs</span></div><div class="project-actions"><a class="text-link" href="#case-ai-reel">Explore case study <span>↗</span></a><a class="text-link" href="https://github.com/lakshaymudgal925-byte/ai-reel-factory" target="_blank" rel="noopener">GitHub repository ↗</a></div></div>
-        </article>
-
-        <div class="project-list">
-          <article class="project-card glass-panel reveal">
-            <div class="project-card-top"><span class="project-number">02 / REPOSITORY</span><span class="project-category">MACHINE LEARNING</span></div><div class="project-art art-fraud"><span class="art-orb"></span><span class="art-code">01<br>10<br>01</span><span class="art-caption">RISK / SIGNAL</span></div>
-            <div class="project-card-copy"><h3>Loan Fraud Detection</h3><p>Repository identified on your GitHub profile. Add the project objective, model approach, dataset, and verified features to complete this case study.</p><div class="project-tags"><span>Repository project</span><span>Details editable</span></div><a class="text-link" href="#case-loan">View case study ↗</a></div>
-          </article>
-          <article class="project-card glass-panel reveal">
-            <div class="project-card-top"><span class="project-number">03 / REPOSITORY</span><span class="project-category">RECOMMENDER SYSTEM</span></div><div class="project-art art-movie"><div class="movie-tiles"><i>◈</i><i>◉</i><i>✦</i><i>◎</i></div><span class="art-caption">DISCOVER / MATCH</span></div>
-            <div class="project-card-copy"><h3>Movie Recommended System</h3><p>Repository identified on your GitHub profile. Add the recommendation method, data sources, user flow, and verified features.</p><div class="project-tags"><span>Repository project</span><span>Details editable</span></div><a class="text-link" href="#case-movie">View case study ↗</a></div>
-          </article>
-          <article class="project-card glass-panel reveal">
-            <div class="project-card-top"><span class="project-number">04 / REPOSITORY</span><span class="project-category">DATA SCIENCE</span></div><div class="project-art art-cluster"><div class="cluster-points"></div><span class="art-caption">SEGMENT / INSIGHT</span></div>
-            <div class="project-card-copy"><h3>Shopping Mall Clustering</h3><p>Repository identified on your GitHub profile. Add the clustering objective, features, algorithm, evaluation, and insights.</p><div class="project-tags"><span>Repository project</span><span>Details editable</span></div><a class="text-link" href="#case-cluster">View case study ↗</a></div>
-          </article>
-          <article class="project-card glass-panel reveal">
-            <div class="project-card-top"><span class="project-number">05 / REPOSITORY</span><span class="project-category">PREDICTIVE MODELING</span></div><div class="project-art art-football"><div class="field-lines"></div><span class="art-caption">MATCH / PREDICT</span></div>
-            <div class="project-card-copy"><h3>Football Winning Prediction by ANN</h3><p>Repository identified on your GitHub profile. Add the prediction target, input variables, ANN design, and evaluation details.</p><div class="project-tags"><span>Repository project</span><span>Details editable</span></div><a class="text-link" href="#case-football">View case study ↗</a></div>
-          </article>
-          <article class="project-card glass-panel reveal">
-            <div class="project-card-top"><span class="project-number">06 / REPOSITORY</span><span class="project-category">DEEP LEARNING</span></div><div class="project-art art-churn"><div class="churn-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">CUSTOMER / SIGNAL</span></div>
-            <div class="project-card-copy"><h3>Customer Churn ANN Prediction</h3><p>Your repository description identifies a customer churn prediction system with a deep-learning model, preprocessing, training, prediction, and an interactive analytics dashboard.</p><div class="project-tags"><span>ANN</span><span>Prediction</span><span>Analytics</span></div><a class="text-link" href="#case-churn">View case study ↗</a></div>
-          </article>
+      <div class="about-grid">
+        <div>
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious by nature.<br /><span class="serif italic">Builder by choice.</span></h2>
         </div>
 
-        <div class="case-studies">
-          <div class="case-intro reveal"><span class="section-index">CASE STUDY ARCHIVE / EDITABLE</span><h3>Go beyond the<br><span class="gradient-text">repository.</span></h3><p>Expand a project to document the thinking, decisions, process, and lessons behind the build. Replace every bracketed prompt with your real experience.</p></div>
-          <div class="case-accordion">
-            <details class="case-detail reveal" id="case-ai-reel" open>
-              <summary><span class="case-id">01</span><span><b>AI Reel Automation</b><small>Featured · AI / Automation</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content">
-                <p class="case-placeholder">Verified from the public repository README. The core workflow is developed and a previous Shotstack render succeeded; final end-to-end validation remains pending because an API credit limitation affected image generation. Keep that status transparent when presenting the project.</p>
-                <div class="case-fields">
-                  <div><h4>Overview</h4><p>AI Reel Factory is an n8n-powered automation project designed to streamline short-form video production by connecting AI image generation with automated video rendering.</p></div><div><h4>Problem statement</h4><p>Short-form video creation can involve several separate steps and services. This project explores connecting those steps into a coordinated workflow rather than handling each stage manually.</p></div>
-                  <div><h4>My solution</h4><p>Use n8n to orchestrate the process, OpenAI Gateway to generate visual assets, and Shotstack to compose and render the video. REST APIs connect the services.</p></div><div><h4>Main features</h4><p>Multi-step workflow automation; AI-generated visual assets; API integrations; automated video rendering.</p></div>
-                  <div><h4>Technologies</h4><p>n8n (workflow automation), OpenAI Gateway (AI image generation), Shotstack (video composition and rendering), and REST APIs (service integration).</p></div><div><h4>Development process</h4><p>The documented workflow orchestrates the stages in sequence: n8n starts and coordinates the workflow, OpenAI Gateway generates visual assets, the assets are prepared for composition, and Shotstack renders the video.</p></div>
-                  <div><h4>Challenges faced</h4><p>Final end-to-end validation is pending due to an API credit limitation affecting image generation. The README also identifies error handling and reliability as areas for future improvement.</p></div><div><h4>What I learned</h4><p>[Add your own reflection: what you learned about workflow orchestration, API integration, asset handoff, rendering, debugging, and reliability.]</p></div>
-                </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/ai-reel-factory" target="_blank" rel="noopener">GitHub repository ↗</a><a href="https://github.com/lakshaymudgal925-byte/ai-reel-factory#readme" target="_blank" rel="noopener">Project README ↗</a><span>Live project: [No live demo URL supplied]</span></div>
-              </div>
-            </details>
-            <details class="case-detail reveal" id="case-loan">
-              <summary><span class="case-id">02</span><span><b>Loan Fraud Detection</b><small>Machine learning · Repository verified</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content"><p class="case-placeholder">Repository: Loan_fraud_detaction. The public repository currently has no description; complete this case study from your implementation.</p><div class="case-fields">
-                <div><h4>Overview</h4><p>[Explain the goal and intended users.]</p></div><div><h4>Problem statement</h4><p>[Define the fraud-detection problem and context.]</p></div><div><h4>My solution</h4><p>[Describe the model and workflow you implemented.]</p></div><div><h4>Main features</h4><p>[List verified features.]</p></div><div><h4>Technologies</h4><p>[List actual languages, libraries, and tools.]</p></div><div><h4>Development process</h4><p>[Describe data preparation, modeling, and testing.]</p></div><div><h4>Challenges faced</h4><p>[Add a real technical challenge.]</p></div><div><h4>What I learned</h4><p>[Add your key takeaways.]</p></div>
-              </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/Loan_fraud_detaction" target="_blank" rel="noopener">GitHub repository ↗</a><span>Live project: [Add URL if deployed]</span></div></div>
-            </details>
-            <details class="case-detail reveal" id="case-movie">
-              <summary><span class="case-id">03</span><span><b>Movie Recommended System</b><small>Recommendation system · Repository verified</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content"><p class="case-placeholder">Repository: Movie-Recommended-system. The repository contains an app.py file and a notebook; add verified implementation details below.</p><div class="case-fields">
-                <div><h4>Overview</h4><p>[Describe the recommendation experience.]</p></div><div><h4>Problem statement</h4><p>[What discovery problem does it solve?]</p></div><div><h4>My solution</h4><p>[Explain the recommendation approach.]</p></div><div><h4>Main features</h4><p>[List implemented features.]</p></div><div><h4>Technologies</h4><p>[Add actual stack and libraries.]</p></div><div><h4>Development process</h4><p>[Describe data preparation, model, interface, and tests.]</p></div><div><h4>Challenges faced</h4><p>[Add a real challenge.]</p></div><div><h4>What I learned</h4><p>[Add your lessons.]</p></div>
-              </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/Movie-Recommended-system" target="_blank" rel="noopener">GitHub repository ↗</a><span>Live project: [Add URL if deployed]</span></div></div>
-            </details>
-            <details class="case-detail reveal" id="case-cluster">
-              <summary><span class="case-id">04</span><span><b>Shopping Mall Clustering</b><small>Data science · Repository verified</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content"><p class="case-placeholder">Repository: shopping-mall-clustering. Add the actual dataset, clustering method, and findings from your project.</p><div class="case-fields">
-                <div><h4>Overview</h4><p>[Describe the analysis and intended outcome.]</p></div><div><h4>Problem statement</h4><p>[Define the segmentation question.]</p></div><div><h4>My solution</h4><p>[Describe your actual clustering approach.]</p></div><div><h4>Main features</h4><p>[List implemented analysis or outputs.]</p></div><div><h4>Technologies</h4><p>[List actual tools and libraries.]</p></div><div><h4>Development process</h4><p>[Describe cleaning, exploration, modeling, and validation.]</p></div><div><h4>Challenges faced</h4><p>[Add a real challenge.]</p></div><div><h4>What I learned</h4><p>[Add your takeaways.]</p></div>
-              </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/shopping-mall-clustering" target="_blank" rel="noopener">GitHub repository ↗</a><span>Live project: [Add URL if deployed]</span></div></div>
-            </details>
-            <details class="case-detail reveal" id="case-football">
-              <summary><span class="case-id">05</span><span><b>Football Winning Prediction by ANN</b><small>Predictive modeling · Repository verified</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content"><p class="case-placeholder">Repository: Football-Winning-Prediction-by-ANN. Add the target definition, input data, model details, and evaluation from your implementation.</p><div class="case-fields">
-                <div><h4>Overview</h4><p>[Describe the prediction task.]</p></div><div><h4>Problem statement</h4><p>[Explain the question the model addresses.]</p></div><div><h4>My solution</h4><p>[Describe the ANN architecture and approach.]</p></div><div><h4>Main features</h4><p>[List actual implemented features.]</p></div><div><h4>Technologies</h4><p>[List actual stack.]</p></div><div><h4>Development process</h4><p>[Describe preprocessing, training, and evaluation.]</p></div><div><h4>Challenges faced</h4><p>[Add a real challenge.]</p></div><div><h4>What I learned</h4><p>[Add your takeaways.]</p></div>
-              </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/Football-Winning-Prediction-by-ANN" target="_blank" rel="noopener">GitHub repository ↗</a><span>Live project: [Add URL if deployed]</span></div></div>
-            </details>
-            <details class="case-detail reveal" id="case-churn">
-              <summary><span class="case-id">06</span><span><b>Customer Churn ANN Prediction</b><small>Deep learning · Repository verified</small></span><span class="case-state">DETAILS <i>＋</i></span></summary>
-              <div class="case-content"><p class="case-placeholder">Repository description identifies a customer churn prediction system with a deep-learning model, preprocessing, training, prediction, and an interactive dashboard for churn insights.</p><div class="case-fields">
-                <div><h4>Overview</h4><p>[Describe the application and intended users.]</p></div><div><h4>Problem statement</h4><p>[Explain the customer-retention problem.]</p></div><div><h4>My solution</h4><p>[Describe the actual ANN and prediction workflow.]</p></div><div><h4>Main features</h4><p>[Confirm the dashboard and implemented features.]</p></div><div><h4>Technologies</h4><p>[List exact libraries, frameworks, and tools.]</p></div><div><h4>Development process</h4><p>[Describe preprocessing, training, integration, and validation.]</p></div><div><h4>Challenges faced</h4><p>[Add a real challenge.]</p></div><div><h4>What I learned</h4><p>[Add your takeaways.]</p></div>
-              </div><div class="case-links"><a href="https://github.com/lakshaymudgal925-byte/Customer-Churn-ANN-Prediction-System" target="_blank" rel="noopener">GitHub repository ↗</a><span>Live project: [Add URL if deployed]</span></div></div>
-            </details>
-          </div>
-        </div>
-        <div class="all-work-link reveal"><span>MORE CODE / MORE CURIOSITY</span><a class="button button-ghost" href="https://github.com/lakshaymudgal925-byte?tab=repositories" target="_blank" rel="noopener">Explore all repositories ↗</a></div>
-      </div>
-    </section>
-
-    
-<section class="journey-section" id="journey">
-  <div class="journey-container">
-
-    <div class="journey-heading">
-      <span class="section-kicker">// MY PATH</span>
-      <h2>My <span>Journey</span></h2>
-      <p>
-        Every project, experiment, and challenge is another step
-        toward building something meaningful.
-      </p>
-    </div>
-
-    <div class="journey-timeline">
-
-      <article class="journey-item">
-        <div class="journey-node">01</div>
-        <div class="journey-card">
-          <span class="journey-label">THE BEGINNING</span>
-          <h3>Curiosity Meets Code</h3>
+        <div class="about-copy">
           <p>
-            Started exploring programming and technology, building
-            an understanding of how software works and how ideas
-            can become real-world solutions.
+            I'm Lakshy Mudgal, a developer interested in using
+            technology to solve real-world problems. My work
+            revolves around machine learning, data-driven systems
+            and intelligent automation.
           </p>
-          <div class="journey-tags">
-            <span>Programming</span>
-            <span>Problem Solving</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="journey-item">
-        <div class="journey-node">02</div>
-        <div class="journey-card">
-          <span class="journey-label">BUILDING FOUNDATIONS</span>
-          <h3>Discovering Data Science</h3>
           <p>
-            Explored Python, data analysis, machine learning,
-            and the process of finding useful patterns in data.
+            I enjoy turning ideas into working prototypes,
+            understanding how systems behave and continuously
+            improving the way I build software.
           </p>
-          <div class="journey-tags">
-            <span>Python</span>
-            <span>Data Science</span>
-            <span>Machine Learning</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="journey-item">
-        <div class="journey-node">03</div>
-        <div class="journey-card">
-          <span class="journey-label">LEARNING BY BUILDING</span>
-          <h3>Turning Ideas into Projects</h3>
-          <p>
-            Put concepts into practice through projects involving
-            loan fraud detection, movie recommendations,
-            customer churn prediction, and clustering.
-          </p>
-          <div class="journey-tags">
-            <span>Predictive Models</span>
-            <span>ANN</span>
-            <span>Data Analysis</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="journey-item">
-        <div class="journey-node">04</div>
-        <div class="journey-card">
-          <span class="journey-label">EXPLORING AI AUTOMATION</span>
-          <h3>Building AI Reel Factory</h3>
-          <p>
-            Created an automated video-generation workflow using
-            n8n, OpenAI Gateway, and Shotstack to connect AI-generated
-            visual assets with video composition and rendering.
-          </p>
-          <div class="journey-tags">
-            <span>n8n</span>
-            <span>OpenAI</span>
-            <span>Shotstack</span>
-            <span>REST APIs</span>
-          </div>
-          <a
-            class="journey-link"
-            href="https://github.com/lakshaymudgal925-byte/ai-reel-factory"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Explore Project ↗
+          <a href="https://github.com/lakshaymudgal925-byte" target="_blank" rel="noopener noreferrer" class="text-link">
+            Explore my GitHub <span>↗</span>
           </a>
         </div>
-      </article>
+      </div>
 
-      <article class="journey-item">
-        <div class="journey-node">05</div>
-        <div class="journey-card">
-          <span class="journey-label">WHAT'S NEXT</span>
-          <h3>The Journey Continues</h3>
-          <p>
-            Continuing to explore artificial intelligence,
-            machine learning, automation, and software development.
-            The goal is to keep learning, experimenting, and building.
-          </p>
-          <div class="journey-tags">
-            <span>AI Engineering</span>
-            <span>Automation</span>
-            <span>Continuous Learning</span>
+      <div class="about-statement">
+        <span class="statement-mark">“</span>
+        <p>Technology becomes powerful when <span class="serif italic">intelligence meets intention.</span></p>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="section-heading">
+        <span class="section-number">02 / THE JOURNEY</span>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="journey-heading">
+        <p class="eyebrow">THE PROCESS</p>
+        <h2>Progress is a <span class="serif italic">practice.</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-index">01</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">FOUNDATION</span>
+            <h3>Discovering the world of code</h3>
+            <p>Building programming fundamentals and developing an interest in computational thinking and problem-solving.</p>
+          </div>
+          <span class="timeline-symbol">↗</span>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-index">02</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">EXPLORATION</span>
+            <h3>Entering machine learning</h3>
+            <p>Exploring data, predictive models, classification techniques and the fundamentals of intelligent systems.</p>
+          </div>
+          <span class="timeline-symbol">↗</span>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-index">03</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">EXPERIMENTATION</span>
+            <h3>Learning by building</h3>
+            <p>Creating projects across fraud detection, recommendation systems, clustering and predictive analytics.</p>
+          </div>
+          <span class="timeline-symbol">↗</span>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-index">04</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">INNOVATION</span>
+            <h3>Building AI-powered workflows</h3>
+            <p>Developing AI Reel Factory, an automated content creation workflow combining AI services and video rendering.</p>
+          </div>
+          <span class="timeline-symbol">↗</span>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-index">05</span>
+          <div class="timeline-content">
+            <span class="timeline-tag">WHAT'S NEXT</span>
+            <h3>Creating what comes next</h3>
+            <p>Continuing to explore intelligent applications, automation and opportunities to turn ideas into useful products.</p>
+          </div>
+          <span class="timeline-symbol">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section class="section featured" id="work">
+      <div class="section-heading">
+        <span class="section-number">03 / SELECTED WORK</span>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="featured-top">
+        <div>
+          <p class="eyebrow">FLAGSHIP PROJECT · 01</p>
+          <h2>AI Reel <span class="serif italic">Factory.</span></h2>
+        </div>
+        <span class="project-status">CORE WORKFLOW DEVELOPED</span>
+      </div>
+
+      <div class="featured-visual">
+        <div class="factory-glow"></div>
+        <div class="factory-window">
+          <div class="window-bar">
+            <span></span><span></span><span></span>
+            <small>AI REEL FACTORY / WORKFLOW</small>
+          </div>
+          <div class="workflow">
+            <div class="workflow-node">
+              <span>01</span>
+              <strong>IDEA</strong>
+              <small>Input concept</small>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-node">
+              <span>02</span>
+              <strong>AI</strong>
+              <small>Generate content</small>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-node">
+              <span>03</span>
+              <strong>MEDIA</strong>
+              <small>Visual assets</small>
+            </div>
+            <div class="workflow-connector"></div>
+            <div class="workflow-node">
+              <span>04</span>
+              <strong>RENDER</strong>
+              <small>Shotstack</small>
+            </div>
+          </div>
+          <div class="factory-footer">
+            <span>CONTENT AUTOMATION SYSTEM</span>
+            <span class="factory-indicator">● DEVELOPMENT</span>
           </div>
         </div>
-      </article>
+        <span class="featured-index">FEATURED PROJECT / 001</span>
+      </div>
 
-    </div>
-  </div>
-</section>
+      <div class="featured-description">
+        <div>
+          <h3>From an idea to an automated video workflow.</h3>
+        </div>
+        <div>
+          <p>
+            AI Reel Factory is an AI-powered content creation project
+            designed to streamline the process of turning ideas into
+            short-form video content.
+          </p>
+          <p>
+            The core workflow has been developed, and a previous
+            Shotstack render was successful. Final end-to-end
+            validation remains pending because of an API credit
+            limitation affecting image generation.
+          </p>
+          <div class="tag-list">
+            <span>Artificial Intelligence</span>
+            <span>Automation</span>
+            <span>Shotstack</span>
+            <span>API Integration</span>
+          </div>
+          <a href="https://github.com/lakshaymudgal925-byte/ai-reel-factory" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            View repository <span>↗</span>
+          </a>
+        </div>
+      </div>
 
+      <!-- OTHER PROJECTS -->
+      <div class="projects-heading">
+        <p class="eyebrow">MORE EXPERIMENTS</p>
+        <h2>Other things I've <span class="serif italic">built.</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-card-top"><span>02 / ML</span><span>↗</span></div>
+          <div class="project-art art-one"><span>FD</span><div class="art-ring"></div></div>
+          <h3>Loan Fraud Detection</h3>
+          <p>A machine learning project focused on identifying potentially fraudulent loan applications.</p>
+          <div class="project-card-bottom"><span>CLASSIFICATION</span><span>PYTHON · ML</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top"><span>03 / ML</span><span>↗</span></div>
+          <div class="project-art art-two"><span>RM</span><div class="art-ring"></div></div>
+          <h3>Movie Recommendation System</h3>
+          <p>A recommendation system exploring personalized movie discovery and data-driven suggestions.</p>
+          <div class="project-card-bottom"><span>RECOMMENDATION</span><span>PYTHON · ML</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top"><span>04 / ML</span><span>↗</span></div>
+          <div class="project-art art-three"><span>CL</span><div class="art-ring"></div></div>
+          <h3>Shopping Mall Clustering</h3>
+          <p>Customer segmentation through clustering techniques and exploratory data analysis.</p>
+          <div class="project-card-bottom"><span>UNSUPERVISED ML</span><span>PYTHON</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top"><span>05 / ANN</span><span>↗</span></div>
+          <div class="project-art art-four"><span>AI</span><div class="art-ring"></div></div>
+          <h3>Football Winning Prediction</h3>
+          <p>An artificial neural network project exploring prediction of football match outcomes.</p>
+          <div class="project-card-bottom"><span>NEURAL NETWORK</span><span>PYTHON · ANN</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card-top"><span>06 / ML</span><span>↗</span></div>
+          <div class="project-art art-five"><span>CH</span><div class="art-ring"></div></div>
+          <h3>Customer Churn Prediction</h3>
+          <p>A predictive modelling project focused on identifying customers at risk of leaving a service.</p>
+          <div class="project-card-bottom"><span>PREDICTIVE ANALYTICS</span><span>PYTHON · ML</span></div>
+        </article>
+      </div>
+
+      <p class="project-note">Project descriptions are high-level summaries; repository-specific implementation details can be added after reviewing each README.</p>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="section stack-section" id="stack">
+      <div class="section-heading">
+        <span class="section-number">04 / TOOLKIT</span>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="stack-grid">
+        <div>
+          <p class="eyebrow">TOOLS OF THE TRADE</p>
+          <h2>My creative <span class="serif italic">toolbox.</span></h2>
+          <p class="stack-description">Technologies and concepts I explore to turn problems into practical solutions.</p>
+        </div>
+
+        <div class="stack-items">
+          <div class="stack-item"><span>01</span><strong>Python</strong><small>PROGRAMMING</small></div>
+          <div class="stack-item"><span>02</span><strong>Machine Learning</strong><small>INTELLIGENCE</small></div>
+          <div class="stack-item"><span>03</span><strong>Deep Learning / ANN</strong><small>NEURAL SYSTEMS</small></div>
+          <div class="stack-item"><span>04</span><strong>Data Analysis</strong><small>INSIGHTS</small></div>
+          <div class="stack-item"><span>05</span><strong>API Integration</strong><small>CONNECTIVITY</small></div>
+          <div class="stack-item"><span>06</span><strong>Git & GitHub</strong><small>VERSION CONTROL</small></div>
+          <div class="stack-item"><span>07</span><strong>AI Automation</strong><small>WORKFLOWS</small></div>
+          <div class="stack-item"><span>08</span><strong>HTML / CSS / JavaScript</strong><small>WEB DEVELOPMENT</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section class="section focus-section">
+      <div class="section-heading">
+        <span class="section-number">05 / WHAT DRIVES ME</span>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <span class="focus-icon">✳</span>
+          <h3>Curiosity</h3>
+          <p>Asking better questions and exploring how things work.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-icon">⌘</span>
+          <h3>Experimentation</h3>
+          <p>Learning through building, testing and improving.</p>
+        </article>
+        <article class="focus-card">
+          <span class="focus-icon">↗</span>
+          <h3>Impact</h3>
+          <p>Creating technology with a practical purpose.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact-glow"></div>
+      <p class="eyebrow">HAVE AN IDEA?</p>
+      <h2>Let's build<br /><span class="serif italic">something meaningful.</span></h2>
+      <p class="contact-description">Open to conversations, collaborations and opportunities in technology and AI.</p>
+
+      <a href="mailto:lakshaymudgal925@gmail.com" class="btn btn-primary contact-btn">
+        Start a conversation <span>↗</span>
+      </a>
+
+      <div class="social-links">
+        <a href="https://github.com/lakshaymudgal925-byte" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+        <a href="https://www.linkedin.com/in/lakshy077/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+        <a href="mailto:lakshaymudgal925@gmail.com">EMAIL ↗</a>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
-    <div class="shell footer-main">
-      <a class="brand" href="#home"><span class="brand-mark">L<span>M</span></span><span class="brand-name">LAKSHY<span>.</span></span></a>
-      <div class="footer-nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
-      <div class="footer-social"><a href="https://github.com/lakshaymudgal925-byte" target="_blank" rel="noopener" aria-label="GitHub">GH ↗</a><a href="https://www.linkedin.com/in/lakshy077/" target="_blank" rel="noopener" aria-label="LinkedIn">IN ↗</a><a href="mailto:lakshaymudgal925@gmail.com" aria-label="Email">MAIL ↗</a></div>
-    </div>
-    <div class="shell footer-bottom"><span>© <span id="year"></span> LAKSHY MUDGAL. ALL RIGHTS RESERVED.</span><span>Designed & Built with curiosity by Lakshy Mudgal.</span><a href="#top">BACK TO TOP ↑</a></div>
+    <a class="logo" href="#home">LM<span>.</span></a>
+    <p>Designed with curiosity. Built with intention.</p>
+    <span>© <span id="year"></span> LAKSHY MUDGAL</span>
   </footer>
-  <button class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
 </body>
 </html>
